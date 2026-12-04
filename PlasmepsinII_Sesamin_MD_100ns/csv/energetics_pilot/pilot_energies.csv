@@ -1,0 +1,5 @@
+method,time_ns,vdw_kcal_mol,electrostatic_kcal_mol,polar_solvation_kcal_mol,nonpolar_solvation_kcal_mol,bonded_and_14_kcal_mol,total_kcal_mol
+GB,0,-41.5223,-14.7916,38.8342,-5.1334,-0.0,-22.6131
+GB,50,-28.8155,-5.5553,15.2559,-3.6657,-0.0002,-22.7808
+GB,100,-24.3237,2.184,11.9627,-3.2175,-0.0001,-13.3946
+PB,0,-41.5223,-14.7916,62.7301,-4.004,-0.0,2.4122

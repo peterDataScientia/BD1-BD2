@@ -1,0 +1,5 @@
+,vdw,vdw,electrostatic,electrostatic,polar_solvation,polar_solvation,nonpolar_solvation,nonpolar_solvation,bonded_and_14,bonded_and_14,total,total
+,mean,std,mean,std,mean,std,mean,std,mean,std,mean,std
+method,,,,,,,,,,,,
+GB,-30.637527,6.590840,-5.728555,4.430287,20.958400,7.064404,-4.081427,0.741020,-0.000045,0.000121,-19.489155,4.854074
+PB,-30.637527,6.590840,-5.728555,4.430287,23.372618,13.636213,-3.249018,0.372140,-0.000045,0.000121,-16.242527,7.283181

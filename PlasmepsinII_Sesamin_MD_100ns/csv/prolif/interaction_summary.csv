@@ -1,0 +1,10 @@
+interaction,frames_with_interaction,occupancy_percent,mean_residues_per_frame
+Hydrophobic,995,99.4005994005994,3.5014985014985016
+HBAcceptor,150,14.985014985014985,0.16683316683316685
+HBDonor,0,0.0,0.0
+PiStacking,205,20.47952047952048,0.24475524475524477
+CationPi,0,0.0,0.0
+PiCation,0,0.0,0.0
+Anionic,0,0.0,0.0
+Cationic,0,0.0,0.0
+VdWContact,996,99.5004995004995,4.684315684315684
